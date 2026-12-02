@@ -1,0 +1,9 @@
+requests
+geojson
+geopandas
+shapely
+pyproj
+osmtogeojson
+osmnx
+matplotlib
+cairosvg

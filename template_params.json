@@ -1,0 +1,152 @@
+{
+    "template_B2_hor" : {
+        "FRAME_W" : 640,
+        "FRAME_H" : 380,
+        "FRAME_X0" : 30,
+        "FRAME_Y0" : 41,
+        "layers" : ["roads_named", "buildings","railway","water","coastline"],
+        "colors" : {
+            "background" : "#FFFFFF",
+            "roads_edge" : "#988f5eff",
+            "roads_fill" : "#988f5eff",
+            "buildings_edge" : "black",
+            "buildings_fill" : "#6b4323ff",
+            "railway" : "#301d10ff",
+            "water" : "#dfdbd4ff",
+            "coastline" : "#301d10ff"
+        },
+        "linewidths": {
+            "buildings" : 0.0,
+            "roads" : 0.5,
+            "railway" : 0.35,
+            "water" : 0.7
+        }
+    },
+    "template_B2_ver" : {
+        "FRAME_W" : 438,
+        "FRAME_H" : 550,
+        "FRAME_X0" : 31,
+        "FRAME_Y0" : 51,
+        "layers" : ["roads_named", "buildings","railway","water"],
+        "colors" : {
+            "background" : "#FFFFFF",
+            "roads_edge" : "#F7F3CD",
+            "roads_fill" : "#F7F3CD",
+            "buildings_edge" : "black",
+            "buildings_fill" : "#736F4E",
+            "railway" : "#46432F",
+            "water" : "#B5DCDF"
+        },
+        "linewidths": {
+            "buildings" : 0.0,
+            "roads" : 0.5,
+            "railway" : 0.35,
+            "water" : 0.7
+        }
+    },
+    "template_60x40_ver" : {
+        "FRAME_W" : 380,
+        "FRAME_H" : 500,
+        "FRAME_X0" : 11,
+        "FRAME_Y0" : 0,
+        "layers" : ["roads_all", "buildings","railway","water"],
+        "colors" : {
+            "background" : "#FFFFFF",
+            "roads_edge" : "black",
+            "roads_fill" : "black",
+            "buildings_edge" : "black",
+            "buildings_fill" : "#736F4E",
+            "railway" : "#46432F",
+            "water" : "#B5DCDF"
+        },
+        "linewidths": {
+            "buildings" : 0.0,
+            "roads" : 0.12,
+            "railway" : 0.35,
+            "water" : 0.7
+        }
+    },
+    "template_B1_hor" : {
+        "FRAME_W" : 940,
+        "FRAME_H" : 588,
+        "FRAME_X0" : 30,
+        "FRAME_Y0" : 41,
+        "layers" : ["roads_named", "buildings","railway","water","coastline"],
+        "colors" : {
+            "background" : "#FFFFFF",
+            "roads_edge" : "#988f5eff",
+            "roads_fill" : "#988f5eff",
+            "buildings_edge" : "black",
+            "buildings_fill" : "#462a14ff",
+            "railway" : "#301d10ff",
+            "water" : "#dfdbd4ff",
+            "coastline" : "#301d10ff"
+        },
+        "linewidths": {
+            "buildings" : 0.0,
+            "roads" : 0.5,
+            "railway" : 0.35,
+            "water" : 0.7
+        }
+    },
+    "template_urban_sparse_B2_ver" : {
+        "FRAME_W" : 470,
+        "FRAME_H" : 650,
+        "FRAME_X0" : 10,
+        "FRAME_Y0" : 10,
+        "layers" : ["roads_named"],
+        "colors" : {
+            "background" : "#0e7454ff",
+            "roads_edge" : "#EEEEEE",
+            "roads_fill" : "#EEEEEE"
+        },
+        "linewidths" : {
+            "roads" : 0.25
+        }
+    },
+    "template_urban_dense_B2_ver" : {
+        "FRAME_W" : 662,
+        "FRAME_H" : 470,
+        "FRAME_X0" : 10,
+        "FRAME_Y0" : 10,
+        "layers" : ["roads_all"],
+        "colors" : {
+            "background" : "#0e7454ff",
+            "roads_edge" : "#EEEEEE",
+            "roads_fill" : "#EEEEEE"
+        },
+        "linewidths" : {
+            "roads" : 0.12
+        }
+    },
+    "template_urban_sparse_B2_hor" : {
+        "FRAME_W" : 662,
+        "FRAME_H" : 470,
+        "FRAME_X0" : 21,
+        "FRAME_Y0" : 21,
+        "layers" : ["roads_named"],
+        "colors" : {
+            "background" : "#0e7454ff",
+            "roads_edge" : "#EEEEEE",
+            "roads_fill" : "#EEEEEE"
+        },
+        "linewidths" : {
+            "roads" : 0.25
+        }
+    },
+    "template_urban_dense_B2_hor" : {
+        "FRAME_W" : 660,
+        "FRAME_H" : 470,
+        "FRAME_X0" : 21,
+        "FRAME_Y0" : 21,
+        "layers" : ["roads_all"],
+        "colors" : {
+            "background" : "#0e7454ff",
+            "roads_edge" : "#EEEEEE",
+            "roads_fill" : "#EEEEEE"
+        },
+        "linewidths" : {
+            "roads" : 0.12
+        }
+    }
+}

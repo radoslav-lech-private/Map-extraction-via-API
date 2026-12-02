@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="400mm"
+   height="600mm"
+   viewBox="0 0 400 600"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   sodipodi:docname="template_60x40_ver.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showguides="true"
+     inkscape:zoom="0.26236508"
+     inkscape:cx="101.00429"
+     inkscape:cy="1244.4491"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Warstwa 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:#ffffff;stroke-width:0"
+       id="rect2"
+       width="400.16296"
+       height="89.11348"
+       x="-0.081481934"
+       y="509.6676" />
+    <rect
+       style="fill:#ffffff;stroke-width:0"
+       id="rect2-8"
+       width="10"
+       height="598.78107"
+       x="390"
+       y="0" />
+    <rect
+       style="fill:#ffffff;stroke-width:0"
+       id="rect2-8-1"
+       width="10"
+       height="598.78107"
+       x="0"
+       y="0" />
+    <rect
+       style="fill:#ffffff;stroke-width:0"
+       id="rect2-8-1-2"
+       width="400"
+       height="50.375187"
+       x="7.1054274e-15"
+       y="0" />
+    <rect
+       style="fill:none;stroke:#6f4d36;stroke-width:0.664808;stroke-dasharray:none;stroke-opacity:1"
+       id="rect1"
+       width="499.33521"
+       height="379.33521"
+       x="10.332404"
+       y="-389.6676"
+       ry="0"
+       transform="rotate(90)"
+       inkscape:label="ramka" />
+    <g
+       id="g1"
+       transform="translate(-168.10117,-83.202926)">
+      <text
+         xml:space="preserve"
+         style="font-weight:300;font-size:22.5778px;line-height:0;font-family:Calibri;-inkscape-font-specification:'Calibri Light';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#4b4b4b;fill-opacity:1;stroke:none;stroke-width:1.3;stroke-dasharray:none;stroke-opacity:1"
+         x="369.16055"
+         y="644.48633"
+         id="text1"><tspan
+           sodipodi:role="line"
+           id="tspan1"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:22.5778px;font-family:Garamond;-inkscape-font-specification:Garamond;fill:#4b4b4b;fill-opacity:1;stroke:none;stroke-width:1.3"
+           x="369.16055"
+           y="644.48633">MIASTO</tspan></text>
+      <path
+         id="path1"
+         style="fill:#6f4d36;fill-opacity:1;stroke:none;stroke-width:0.466789;stroke-dasharray:none;stroke-opacity:1"
+         d="m 217.09724,637.16371 82.8691,2.48304 1.99111,-2.48304 -1.99111,-2.48304 z" />
+      <path
+         id="path1-5"
+         style="fill:#6f4d36;fill-opacity:1;stroke:none;stroke-width:0.466789;stroke-dasharray:none;stroke-opacity:1"
+         d="m 521.95745,637.05564 -82.8691,2.48304 -1.99111,-2.48304 1.99111,-2.48304 z" />
+    </g>
+  </g>
+</svg>
